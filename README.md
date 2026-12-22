@@ -9,7 +9,7 @@
 * Грибков Никита Алексеевич, 22 гр.
 
 **Таск-трекер:** [Ссылка на таск-трекер](https://alikin020.atlassian.net/?continue=https%3A%2F%2Falikin020.atlassian.net%2Fwelcome%2Fsoftware%3FprojectId%3D10000&atlOrigin=eyJpIjoiM2UyNjc2OWJjM2IyNGQ4NzllNmRmM2RiYzI3YTMzYWIiLCJwIjoiamlyYS1zb2Z0d2FyZSJ9)
-(Если таск-трекер не загружается, таблица назначений, выгруженная из него, лежит в папке assignments)
+(Если таск-трекер не загружается, таблица назначений, выгруженная из него, находится в файле assignments.csv)
 
 ## Фазы
 
